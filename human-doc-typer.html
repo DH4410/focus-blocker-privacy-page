@@ -8,7 +8,7 @@
 <body>
   <main>
     <h1>Human Doc Typer Privacy Policy</h1>
-    <p>Last updated: December 3, 2026. This policy describes Human Doc Typer version 1.0.4.</p>
+    <p>Last updated: December 4, 2026. This policy describes Human Doc Typer version 1.0.5.</p>
     <h2>Text and Google Docs access</h2>
     <p>Human Doc Typer processes text you enter in its side panel and, when you start a typing session, inserts it into your selected editable Google Docs document. The extension checks the document identity, editor focus and editability, and rendered document or caret feedback to verify input. These checks occur on your device.</p>
     <h2>Data stored on your device</h2>
@@ -19,9 +19,15 @@
     </ul>
     <p>When no typing session is active, “Clear draft” clears the draft and session recovery data. Settings remain saved. Uninstalling the extension removes its browser-managed storage. Extension settings and drafts are not synchronized through the extension's sync storage.</p>
     <h2>Data sharing</h2>
-    <p>The extension does not send text, document details, settings, or usage data to the developer or an analytics service. It has no advertising, analytics, or external server requests and does not sell user data. Text inserted into Google Docs is handled and saved by Google Docs in your Google account, according to your Google Docs settings and Google's privacy policy. Clearing data in this extension does not delete text already inserted into a Google document.</p>
+    <p>The developer does not collect personal data through the extension. The extension does not load remote executable code. The extension does not send text, document details, settings, or usage data to the developer or an analytics service. It does not use advertising or analytics services, make background requests to external servers, or sell user data. Optional user-opened links to the publisher's other extensions are described below. Text inserted into Google Docs is handled and saved by Google Docs in your Google account, according to your Google Docs settings and Google's privacy policy. Clearing data in this extension does not delete text already inserted into a Google document.</p>
     <h2>Permissions</h2>
-    <p>The side panel permission provides the extension interface. The storage permission supports settings, optional saved drafts, and session recovery. Access to docs.google.com supports selecting the target document and checking its editor. The debugger permission sends native text, Enter, and Backspace input to the selected Google Docs tab during a user-started session; the connection is detached when paused, stopped, or finished. The extension does not use this permission to inspect network traffic, cookies, credentials, or unrelated tabs.</p>
+    <p>The side panel permission provides the extension interface. The storage permission supports settings, optional saved drafts, session recovery, and local update-news preferences and release markers. Access to docs.google.com supports selecting the target document and checking its editor. The debugger permission sends native text, Enter, and Backspace input to the selected Google Docs tab during a user-started session; the connection is detached when paused, stopped, or finished. The extension does not use this permission to inspect network traffic, cookies, credentials, or unrelated tabs.</p>
+
+    <h2>Update news and optional related-extension links</h2>
+    <p>The extension stores an update-news preference and release-version markers locally under <code>publisherNews:v1</code>. This state contains <code>autoOpen</code> (whether automatic news tabs are enabled), <code>handledVersion</code> (the release already handled), <code>openedVersion</code> (the release selected for automatic opening), and <code>seenVersion</code> (the release marked read). These values stay on your device and are not sent to the developer. The preference remains until you change it or clear the extension's local data. Release markers are replaced as later releases are handled or read. Uninstalling the extension removes its browser-managed local storage.</p>
+    <p>When enabled, an actual extension update may open one packaged release-news tab in the background. Fresh installation and browser startup do not automatically open this tab. You can turn off “Open a news tab after future updates” on the news page; that choice persists for later versions. The manual What's new link remains available, and a NEW toolbar badge can mark unread release notes. The page and its assets are bundled with the extension; viewing the release notes does not contact a developer server.</p>
+    <p>The release-news page offers a link to a separate gallery of this publisher's other extensions. The gallery opens only when you choose to explore it. Its links go directly to the Chrome Web Store or Microsoft Edge Add-ons website, without developer tracking redirects, analytics parameters or automatic installation. Following a store link opens that provider's website, whose privacy policy then applies.</p>
+
     <h2>Questions</h2>
     <p>For support, use the contact information on the Human Doc Typer store listing.</p>
   </main>
