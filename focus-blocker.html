@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Blocker Privacy Policy</title>
+</head>
+<body>
+  <main>
+    <h1>Focus Blocker Privacy Policy</h1>
+    <p>Last updated: December 4, 2026. This policy applies to Focus Blocker (DNR Redirect) version 1.4.1.</p>
+    <h2>What the extension does</h2>
+    <p>Focus Blocker redirects top-level visits to websites on your chosen blocklist to a reminder page packaged inside the extension while you enable Focus Mode. The browser applies declarative network rules. The extension does not read the contents of the webpages you visit.</p>
+    <h2>Data and browser storage</h2>
+    <p>The website blocklist and enabled Focus Mode preference are stored using <code>chrome.storage.sync</code>. Your browser provider may transmit and synchronize these settings between your signed-in browsers according to your browser sync choices and the provider's privacy policy. This is browser-managed synchronization; the developer does not operate a server to receive these settings.</p>
+    <p>When you choose Block Current Site, the extension reads the current tab's URL and extracts its hostname to add that website to the blocklist. It does not keep a browsing-history log or send this URL to the developer. The browser stores and applies the active dynamic redirect rules for the blocked domains.</p>
+
+    <h2>Update news and optional related-extension links</h2>
+    <p>The extension stores an update-news preference and release-version markers locally under <code>publisherNews:v1</code>. This state contains <code>autoOpen</code> (whether automatic news tabs are enabled), <code>handledVersion</code> (the release already handled), <code>openedVersion</code> (the release selected for automatic opening), and <code>seenVersion</code> (the release marked read). These values stay on your device and are not sent to the developer. The preference remains until you change it or clear the extension's local data. Release markers are replaced as later releases are handled or read. Uninstalling the extension removes its browser-managed local storage.</p>
+    <p>When enabled, an actual extension update may open one packaged release-news tab in the background. Fresh installation and browser startup do not automatically open this tab. You can turn off “Open a news tab after future updates” on the news page; that choice persists for later versions. The manual What's new link remains available, and a NEW toolbar badge can mark unread release notes. The page and its assets are bundled with the extension; viewing the release notes does not contact a developer server.</p>
+    <p>The release-news page offers a link to a separate gallery of this publisher's other extensions. The gallery opens only when you choose to explore it. Its links go directly to the Chrome Web Store or Microsoft Edge Add-ons website, without developer tracking redirects, analytics parameters or automatic installation. Following a store link opens that provider's website, whose privacy policy then applies.</p>
+
+    <h2>Sharing and external services</h2>
+    <p>The developer does not collect personal data through the extension. The extension does not send blocklists, active-tab data, preferences or usage data to a developer server, sell these data, or use advertising or analytics services. The browser provider handles browser synchronization, and a store provider handles any store page you choose to visit. The extension does not load remote executable code.</p>
+    <h2>Retention and your controls</h2>
+    <p>Remove a website in the popup to remove it from the saved blocklist. Turn Focus Mode off to disable the blocking rules. The saved blocklist and Focus Mode preference remain until changed or removed through the browser's extension-data or sync controls. Your browser provider may retain synchronized copies according to its policies, so uninstalling on one device does not guarantee deletion of every cloud copy. Use your browser's sync controls to manage synchronized settings. Uninstalling the extension removes its browser-managed local storage and blocking rules.</p>
+    <p>The local update-news preference remains until you change it or clear local extension data. Version markers are replaced as later releases are handled or read. Disabling automatic news tabs does not prevent you from opening What's new manually.</p>
+    <h2>Permissions</h2>
+    <p>The storage permission saves the blocklist, Focus Mode preference and local update-news state. The tabs permission supports reading the active hostname for Block Current Site; the extension also opens the optional packaged news tab when enabled. The declarativeNetRequest permission manages the website redirect rules. Host access to <code>&lt;all_urls&gt;</code> lets those rules redirect websites chosen by you, rather than a fixed developer-selected set. It is not used to read page content or send browsing data to the developer.</p>
+    <h2>Questions</h2>
+    <p>For support, use the contact information on the Focus Blocker store listing.</p>
+  </main>
+</body>
+</html>
