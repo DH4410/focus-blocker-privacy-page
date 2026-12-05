@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Duskfall: Evening Dark Mode - Privacy Policy</title><style>body{max-width:44rem;margin:2rem auto;padding:0 1.2rem;font:16px/1.6 system-ui,sans-serif}h1{line-height:1.25}code{background:#8882;padding:0 .25em;border-radius:3px}a{overflow-wrap:anywhere}</style></head><body><main>
+<h1>Duskfall: Evening Dark Mode - Privacy Policy</h1>
+<p>Last updated: December 5, 2026</p>
+<p>Duskfall is an extension for Microsoft Edge that darkens web pages. This policy describes what it reads, what it saves, and how you control that.</p>
+<h2>Summary</h2>
+<ul><li>The developer receives nothing about you or your browsing.</li><li>Nothing is sent anywhere unless you turn on "Weather outside" (see below).</li><li>It has no accounts, no analytics, no advertising and no remote code.</li><li>What it saves is kept in the extension's local storage in your browser.</li></ul>
+<h2>What Duskfall saves</h2>
+<p>Duskfall saves the following with the browser's local extension storage (<code>storage.local</code>). It does not use synced storage.</p>
+<p><strong>Your settings:</strong> whether Duskfall is on, whether pages are dark all the time or only at night, the level you chose, warmth, whether the reading lamp is on, and the times for the night hours. Only settings you have changed need to be saved; the rest use built-in defaults.</p>
+<p><strong>The sky outside:</strong> the city you picked (if you picked one), whether weather is shown, and the last weather answer with the position it was for and the time it arrived.</p>
+<p><strong>Site names.</strong> These are host names, such as <code>example.com</code>, in lower case and without a leading <code>www.</code>. There are two lists:</p>
+<ul><li><strong>Your per-site choices:</strong> sites you switched off, or switched on even though they look dark already.</li><li><strong>Sites detected as already dark:</strong> when you visit a site whose page looks mostly dark, Duskfall remembers its host name so it can leave it alone next time. This happens automatically. The list holds at most 300 names; when it is full, the earliest added are dropped. A name is removed if you visit the site again and its page no longer looks dark.</li></ul>
+<p>Because of these lists, the saved data shows that some particular sites were visited in this browser. Duskfall does not save full page addresses, page titles, page content, anything you type, or the time of your visits.</p>
+<p>If you allow Duskfall to run in InPrivate windows, site names from those windows are saved in the same way and remain after the window is closed. Duskfall does not run in InPrivate windows unless you allow it.</p>
+<h2>What Duskfall reads but does not save</h2>
+<p>To do its job, Duskfall runs on the web pages you open. In your browser, it reads a page's colors, element sizes and layout, picture file types, and where text sits on or near pictures, to decide what to darken and what to leave alone. When the reading lamp is on, it follows the position of your pointer. When you open the Duskfall popup, the page tells the popup its host name and whether it looks dark. None of this is sent off your device, and apart from the site names described above, none of it is saved.</p>
+<p>To draw the sky at the top of the popup, Duskfall reads your computer's date, time and time zone name, and takes the main city of that time zone unless you picked another from its list. It does not ask your browser or any service for your location.</p>
+<p>Duskfall darkens a page by adding styling to it in your browser. A website's own scripts may be able to notice that the page has been changed. Duskfall does not send websites your settings or lists.</p>
+<h2>Weather (off unless you turn it on)</h2>
+<p>When "Weather outside" is on and you open the popup, and the saved answer is more than half an hour old, Duskfall asks a weather service for the current weather:</p>
+<ul><li><strong>Cities in the United States</strong> (including Puerto Rico, Guam, the U.S. Virgin Islands, American Samoa and the Northern Mariana Islands): the National Weather Service, a U.S. government agency (<code>api.weather.gov</code>).</li><li><strong>All other cities, and U.S. cities when the National Weather Service does not answer:</strong> Open-Meteo (<code>api.open-meteo.com</code>).</li></ul>
+<p>The request contains the latitude and longitude of the chosen city, to two decimal places, taken from a list inside the extension. It is not the position of your device. It contains no name, account, page address or identifier of yours.</p>
+<p>As with any request over the internet, the service also receives your IP address and basic details your browser sends, such as its type.</p>
+<ul><li>The National Weather Service says it records, for each request, details such as the time, IP address, browser type and what was asked for. See <a href="https://www.weather.gov/privacy">https://www.weather.gov/privacy</a>.</li><li>Open-Meteo's terms say it may collect IP addresses for server maintenance and to prevent misuse, and that its server logs, which may include the coordinates asked about, are deleted after 90 days. See <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a>.</li></ul>
+<p>Turning "Weather outside" off stops these requests.</p>
+<h2>Sharing</h2>
+<p>Duskfall sends nothing to the developer and sells nothing. The only data that goes to a third party is in the weather requests described above.</p>
+<h2>Your control over the data</h2>
+<ul><li>Switching a site you had turned off back on removes your choice for that site. It does not necessarily remove the site from the list of sites detected as already dark.</li><li>Switching Duskfall off stops it darkening pages, but it may still note sites that look dark. To stop it running altogether, disable the extension in Edge.</li><li>To stop weather requests, turn off "Weather outside" under More options.</li><li><strong>To delete everything Duskfall has saved, remove the extension</strong> (in Edge, open <code>edge://extensions</code>, find Duskfall and choose Remove). Its local storage is deleted with it.</li><li>Clearing your browsing history does not by itself clear this extension storage.</li></ul>
+<h2>Permissions</h2>
+<ul><li><strong>storage:</strong> to save the settings and site names described above.</li><li><strong>scripting:</strong> to add Duskfall's own bundled stylesheet and script to pages.</li><li><strong>alarms:</strong> to follow your night hours.</li><li><strong>Access to all sites:</strong> so that any page you open can be darkened. The same access lets the popup ask the weather services above.</li></ul>
+<h2>Changes</h2>
+<p>If Duskfall's handling of data changes, this policy will be updated and the date above changed.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: open an issue at <a href="https://github.com/DH4410/focus-blocker-privacy-page/issues">https://github.com/DH4410/focus-blocker-privacy-page/issues</a></p>
+</main></body></html>
